@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feregotti</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<body>
+
+<header>
+    <h1>Feregotti</h1>
+</header>
+
+<nav>
+    <ul>
+        
+        <li><a href="#inicio">INICIO</a></li>
+        <li><a href="#eventos">EVENTOS</a></li>
+        <li><a href="#galeria">GALERIA</a></li>
+        <li><a href="#catering">CATERING</a></li>
+        <li><a href="#nosotros">NOSOTROS</a></li>
+        <li><a href="#carta">CARTA</a></li>
+        <li><a href="#tienda">TIENDA ONLINE</a></li>
+        <li><a href="#reservas">RESERVA </a></li>
+        <li><a href="#contacto">CONTACTO</a></li>
+    </ul>
+</nav>
+<section class="banner" id="inicio">
+    <img src="imagenes/fachada.png" alt="Cafeteria">
+</section>
+
+
+
+
+
+</footer>
+<div id="formularioOverlay" style="display:none;">
+    <div id="formularioContainer">
+        <h2>Consulta de Catering</h2>
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="email" id="mail" placeholder="Mail">
+        <input type="tel" id="telefono" placeholder="Teléfono">
+        <input type="date" id="fecha" placeholder="Fecha del evento">
+        <input type="number" id="personas" placeholder="Cantidad de personas">
+        <input type="text" id="lugar" placeholder="Lugar del evento">
+        <input type="direction" id="direccion" placeholder="Direccion">
+        <select id="opciones">
+            <option value="">Opción de catering</option>
+            <option value="cafe">Café y pastelería</option>
+            <option value="brunch">Brunch</option>
+            <option value="completo">Servicio completo</option>
+        </select>
+        <button onclick="enviarFormulario()">ENVIAR</button>
+        <button onclick="cerrarFormulario()">CANCELAR</button>
+    </div>
+</div>
+</body>
+</html>
